@@ -16,24 +16,24 @@
   "dependencies": {
     "@astrojs/check": "^0.9.12",
     "@astrojs/netlify": "^8.2.14",
-    "@tailwindcss/vite": "^4.3.0",
+    "@tailwindcss/vite": "^4.3.5",
     "astro-icon": "^1.0.0-next.2",
     "tailwindcss": "^4.3.0"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.11.3",
+    "@axe-core/playwright": "^4.14.1",
     "@emnapi/runtime": "^1.11.3",
-    "@iconify-json/tabler": "^1.1.89",
-    "@playwright/test": "^1.59.1",
+    "@iconify-json/tabler": "^1.2.47",
+    "@playwright/test": "^1.65.1",
     "@storyblok/astro": "^10.3.1",
     "@tailwindcss/typography": "^0.5.19",
-    "@vitest/ui": "^5.1.0",
-    "astro": "^7.4.12",
+    "@vitest/ui": "^5.1.2",
+    "astro": "^7.4.13",
     "happy-dom": "^21.0.4",
-    "lefthook": "^2.1.6",
-    "prettier": "^3.0.3",
+    "lefthook": "^2.2.4",
+    "prettier": "^3.10.1",
     "prettier-plugin-astro": "^0.14.0",
     "typescript": "^5.2.2",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   }
 }
